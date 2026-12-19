@@ -1,0 +1,14 @@
+data/
+*.pth
+*.keras
+*.npz
+*.csv
+*.docx
+corpus.txt
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+CIFAR10_results/
+rnn_training/
+part4_samples/
+.env
