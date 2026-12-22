@@ -1,4 +1,6 @@
-<img width="100%" src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/profile-ai.svg" alt="Vighnesh Sarmalkar · AI Engineer · Machine learning, NLP and computer vision" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=3000&pause=1000&color=00F5FF&width=900&height=60&lines=Hey%2C+I'm+Vighnesh+%F0%9F%91%8B;AI+Engineer+%E2%9A%A1;I+build+models+for+text+and+images;From+Python+notebooks+to+live+AI+apps;Exploring+Generative+AI+and+AI+agents+%F0%9F%A4%96" alt="Hey, I'm Vighnesh 👋 · AI Engineer" width="100%" />
+
+<img width="100%" src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/profile-wave.svg" alt="Vighnesh Sarmalkar · AI Engineer · Machine learning, NLP and computer vision" />
 
 <p align="center">
   <a href="#featured-apps"><strong>Live apps</strong></a>　 /　 <a href="#tech-stack"><strong>Tech stack</strong></a>　 /　 <a href="https://github.com/vigszz/vigszz/tree/main/deep-learning"><strong>Deep learning notebooks</strong></a>　 /　 <a href="#github-activity"><strong>GitHub activity</strong></a>
