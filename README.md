@@ -1,47 +1,67 @@
-<img src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/profile-wave.svg" width="100%" alt="Vighnesh Sarmalkar · Machine learning, deep learning and NLP" />
+<img width="100%" src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/profile-ai.svg" alt="Vighnesh Sarmalkar · AI Engineer · Machine learning, NLP and computer vision" />
 
-<p align="center"><a href="#featured-apps"><b>Featured apps</b></a>　 ·　 <a href="https://github.com/vigszz/vigszz/tree/main/deep-learning"><b>Notebook collection</b></a>　 ·　 <a href="#toolkit"><b>Toolkit</b></a></p>
+<p align="center">
+  <a href="#featured-apps"><strong>Live apps</strong></a>　 /　 <a href="#tech-stack"><strong>Tech stack</strong></a>　 /　 <a href="https://github.com/vigszz/vigszz/tree/main/deep-learning"><strong>Deep learning notebooks</strong></a>　 /　 <a href="#github-activity"><strong>GitHub activity</strong></a>
+</p>
 
-I'm **Vighnesh**, a mechanical engineering student exploring AI. I've used Python to predict how mufflers reduce noise and neural networks to recognize emotion in writing. I like taking a model from a notebook to an app that someone can try.
+I'm **Vighnesh**, a mechanical engineering student building AI applications in Python. In a muffler acoustics project, I used simulation data to predict noise reduction. Now I build models that work with text and images, and turn them into apps you can try.
 
-**Currently learning**　Generative AI and how AI agents use tools.
+**Currently learning**　Generative AI and how agents use tools.  
+**Open to**　AI engineering and machine learning internships.
 
 ## Featured apps
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3>💬　Bhavana</h3>
-<p>What emotion comes through in a sentence? Compare the model's confidence across joy, love, sadness, anger, fear and surprise.</p>
+<td valign="top" width="50%">
+<a href="https://bhavana-predictor.onrender.com/"><img src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/bhavana.svg" width="100%" alt="Bhavana · Text emotion classification"/></a>
+<p>See how a bidirectional GRU scores six emotions in English text. Try changing one word and watch the confidence scores shift.</p>
 <p><code>BiGRU</code> <code>Keras</code> <code>FastAPI</code></p>
-<a href="https://bhavana-predictor.onrender.com/"><b>Try Bhavana ↗</b></a>　·　<a href="https://github.com/vigszz/Bhavana-predictor">Code</a>
+<a href="https://bhavana-predictor.onrender.com/"><strong>Try Bhavana ↗</strong></a>　·　<a href="https://github.com/vigszz/Bhavana-predictor">Source code</a>
 </td>
-<td width="50%" valign="top">
-<h3>🌱　Mansik</h3>
-<p>Explore how a student survey model's predicted well-being score changes with sleep, study time and social media use. For learning only.</p>
-<p><code>Random Forest</code> <code>scikit-learn</code></p>
-<a href="https://mansik-3.onrender.com/"><b>Try Mansik ↗</b></a>　·　<a href="https://github.com/vigszz/Mansik">Code</a>
+<td valign="top" width="50%">
+<a href="https://mansik-3.onrender.com/"><img src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/mansik.svg" width="100%" alt="Mansik · Student survey regression"/></a>
+<p>Explore predicted well-being scores from student survey data. My random forest reached a test R² of <strong>0.878</strong> versus 0.745 for linear regression.</p>
+<p><code>scikit-learn</code> <code>pandas</code> <code>FastAPI</code></p>
+<a href="https://mansik-3.onrender.com/"><strong>Try Mansik ↗</strong></a>　·　<a href="https://github.com/vigszz/Mansik">Source code</a>
 </td>
 </tr>
 </table>
 
-## Inside my notebooks
+## Tech stack
 
-| Question | Experiment | Recorded result |
+**Machine learning & deep learning**
+
+![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-C03924?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-B95000?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-B51B2B?style=flat-square&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-225D81?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-334155?style=flat-square&logo=python&logoColor=white)
+
+**Data & experimentation**
+
+![NumPy](https://img.shields.io/badge/NumPy-174C76?style=flat-square&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-401B70?style=flat-square&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-B84916?style=flat-square&logo=jupyter&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colab-86530A?style=flat-square&logo=googlecolab&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-176686?style=flat-square&logo=mysql&logoColor=white)
+
+**APIs & deployment**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-00786F?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-B51D57?style=flat-square&logo=pydantic&logoColor=white) ![Git](https://img.shields.io/badge/Git-BB3820?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-195ECC?style=flat-square&logo=githubactions&logoColor=white) ![Render](https://img.shields.io/badge/Render-162238?style=flat-square&logo=render&logoColor=white)
+
+## Deep learning experiments
+
+| Notebook | What I tested | Recorded result |
 | :--- | :--- | :--- |
-| Can three models outperform one? | [CIFAR-10 ensemble](https://github.com/vigszz/vigszz/tree/main/deep-learning/cifar10) | 92.93% test accuracy |
-| Can a model spot sentiment in a tweet? | [Sentiment140](https://github.com/vigszz/vigszz/tree/main/deep-learning/sentiment140) | 0.7956 validation F1 |
-| Which model predicts the next character better? | [LSTM vs. GRU](https://github.com/vigszz/vigszz/tree/main/deep-learning/character-generation) | LSTM won with 4.913 validation perplexity |
-| Can a network recover a noisy digit? | [MNIST autoencoders](https://github.com/vigszz/vigszz/tree/main/deep-learning/mnist-autoencoders) | +7.12 dB PSNR at Gaussian noise level 0.3 |
-| Which customers have similar spending habits? | [Self-organizing maps](https://github.com/vigszz/vigszz/tree/main/deep-learning/customer-segmentation) | 8,950 customers mapped |
+| [CIFAR-10](https://github.com/vigszz/vigszz/tree/main/deep-learning/cifar10) | Three CNNs with test-time augmentation | **92.93%** test accuracy |
+| [Sentiment140](https://github.com/vigszz/vigszz/tree/main/deep-learning/sentiment140) | Soft voting across sentiment models | **0.7956** validation F1 |
+| [Text generation](https://github.com/vigszz/vigszz/tree/main/deep-learning/character-generation) | Character-level LSTM vs. GRU | **4.913** LSTM validation perplexity |
+| [MNIST](https://github.com/vigszz/vigszz/tree/main/deep-learning/mnist-autoencoders) | Denoising at Gaussian noise level 0.3 | **+7.12 dB** PSNR |
+| [Customer segmentation](https://github.com/vigszz/vigszz/tree/main/deep-learning/customer-segmentation) | Self-organizing map and K-means | **8,950** customers mapped |
 
-## Toolkit
+[Explore all five notebooks, plots and setup guides →](https://github.com/vigszz/vigszz/tree/main/deep-learning)
 
-**Modeling**　 `Python`　`PyTorch`　`TensorFlow`　`Keras`　`scikit-learn`  
-**Data & deployment**　 `NumPy`　`pandas`　`FastAPI`　`Pydantic`　`Render`
+## GitHub activity
 
-<h2 align="center">🐍 Contribution Snake</h2>
+<p align="center">
+  <a href="https://github.com/vigszz?tab=repositories"><img src="https://img.shields.io/github/stars/vigszz?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=077C91" alt="GitHub stars"/></a>
+  <a href="https://github.com/vigszz?tab=followers"><img src="https://img.shields.io/github/followers/vigszz?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=6951BC" alt="GitHub followers"/></a>
+  <a href="https://github.com/vigszz/Bhavana-predictor/commits/main/"><img src="https://img.shields.io/github/last-commit/vigszz/Bhavana-predictor?style=flat-square&amp;label=Bhavana%20updated&amp;color=077C91" alt="Last Bhavana commit"/></a>
+</p>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/vigszz/vigszz/output/snake-cyberpunk.svg" alt="Contribution Snake" width="100%"/>
-</div>
+<img src="https://raw.githubusercontent.com/vigszz/vigszz/output/snake-cyberpunk.svg" width="100%" alt="Animated snake tracing my GitHub contributions"/>
+
+<p align="center"><a href="https://github.com/vigszz?tab=repositories"><strong>Browse my repositories ↗</strong></a></p>
