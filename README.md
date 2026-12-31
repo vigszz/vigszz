@@ -47,6 +47,16 @@ I built the GPT workflow with LangChain and FastAPI. When GPT is unavailable, a 
 
 ## Tech stack
 
+**Generative AI & retrieval**
+
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-147966?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-27272A?style=flat-square&logo=ollama&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-885408?style=flat-square&logo=huggingface&logoColor=white)
+
+Retrieval-augmented generation (RAG) · Local LLM inference with Ollama · Structured outputs with Pydantic
+
+**Text & speech**
+
+![Transformers](https://img.shields.io/badge/Transformers-514999?style=flat-square) ![MiniLM](https://img.shields.io/badge/MiniLM-443880?style=flat-square) ![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-215C85?style=flat-square) ![librosa](https://img.shields.io/badge/librosa-226A72?style=flat-square) ![Praat Parselmouth](https://img.shields.io/badge/Praat%20Parselmouth-55516B?style=flat-square)
+
 **Machine learning & deep learning**
 
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-C03924?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-B95000?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-B51B2B?style=flat-square&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-225D81?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-334155?style=flat-square&logo=python&logoColor=white)
@@ -57,7 +67,7 @@ I built the GPT workflow with LangChain and FastAPI. When GPT is unavailable, a 
 
 **APIs & deployment**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-00786F?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-B51D57?style=flat-square&logo=pydantic&logoColor=white) ![Git](https://img.shields.io/badge/Git-BB3820?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-195ECC?style=flat-square&logo=githubactions&logoColor=white) ![Render](https://img.shields.io/badge/Render-162238?style=flat-square&logo=render&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-00786F?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-B51D57?style=flat-square&logo=pydantic&logoColor=white) ![Git](https://img.shields.io/badge/Git-BB3820?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-195ECC?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-161622?style=flat-square&logo=vercel&logoColor=white) ![Upstash Redis](https://img.shields.io/badge/Upstash%20Redis-18695A?style=flat-square&logo=upstash&logoColor=white) ![Render](https://img.shields.io/badge/Render-162238?style=flat-square&logo=render&logoColor=white)
 
 ## Deep learning experiments
 
