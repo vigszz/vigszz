@@ -26,15 +26,15 @@ I built the GPT workflow with LangChain and FastAPI. When GPT is unavailable, a 
 
 `OpenAI` `LangChain` `FastAPI` `ONNX Runtime` `Redis` `Vercel`
 
-### Earlier projects
+### More projects
 
 <table>
 <tr>
 <td valign="top" width="50%">
-<a href="https://bhavana-predictor.onrender.com/"><img src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/bhavana.svg" width="100%" alt="Bhavana · Text emotion classification"/></a>
-<p>See how a bidirectional GRU scores six emotions in English text. Try changing one word and watch the confidence scores shift.</p>
-<p><code>BiGRU</code> <code>Keras</code> <code>FastAPI</code></p>
-<a href="https://bhavana-predictor.onrender.com/"><strong>Try Bhavana 1.0 ↗</strong></a>　·　<a href="https://github.com/vigszz/Bhavana-predictor">Source code</a>
+<a href="https://thermooptima-lakshya.vercel.app/"><img src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/thermooptima.svg" width="100%" alt="ThermoOptima · Steam optimisation"/></a>
+<p>Explore how reusing heat cuts steam demand. In the 6 m² simulation, two preheaters used <strong>30.36% less fresh steam</strong> than flash recovery alone.</p>
+<p><code>SciPy</code> <code>scikit-learn</code> <code>FastAPI</code></p>
+<a href="https://thermooptima-lakshya.vercel.app/"><strong>Try ThermoOptima ↗</strong></a>　·　<a href="https://github.com/vigszz/ThermoOptima">Source code</a>
 </td>
 <td valign="top" width="50%">
 <a href="https://mansik-3.onrender.com/"><img src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/mansik.svg" width="100%" alt="Mansik · Student survey regression"/></a>
