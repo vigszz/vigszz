@@ -6,12 +6,26 @@
   <a href="#featured-apps"><strong>Live apps</strong></a>　 /　 <a href="#tech-stack"><strong>Tech stack</strong></a>　 /　 <a href="https://github.com/vigszz/vigszz/tree/main/deep-learning"><strong>Deep learning notebooks</strong></a>　 /　 <a href="#github-activity"><strong>GitHub activity</strong></a>
 </p>
 
-I'm **Vighnesh**, a mechanical engineering student building AI applications in Python. In a muffler acoustics project, I used simulation data to predict noise reduction. Now I build models that work with text and images, and turn them into apps you can try.
+I'm **Vighnesh**, a mechanical engineering student building AI applications in Python. My latest project, **[Bhavana 2.0](https://bhavana-ai.vercel.app/)**, explores how emotion changes across a story told through text or voice. I’ve also used simulation data to model noise reduction in automotive mufflers.
 
 **Currently learning**　Generative AI and how agents use tools.  
 **Open to**　AI engineering and machine learning internships.
 
 ## Featured apps
+
+### Bhavana 2.0 · Emotion analysis for text and voice
+
+[**Try the live demo ↗**](https://bhavana-ai.vercel.app/)　·　[Source code](https://github.com/vigszz/Bhavana-AI)　·　[Model comparison](https://github.com/vigszz/Bhavana-AI#model-results)
+
+[![Bhavana 2.0, a voice and text reflection app](https://raw.githubusercontent.com/vigszz/Bhavana-AI/main/docs/preview.png)](https://bhavana-ai.vercel.app/)
+
+Choose **A small win**, enable **Use GPT**, and see how nervousness can turn into pride. Explore the phrases behind each emotion, listen to a reflection or rewrite a message in a different tone.
+
+I built the GPT workflow with LangChain and FastAPI. When GPT is unavailable, a fine-tuned MiniLM model runs on CPU. On a 350-example synthetic challenge set, the deployed MiniLM classifier reached **74.86% accuracy**, up from **52.57%** for my original BiGRU.
+
+`OpenAI` `LangChain` `FastAPI` `ONNX Runtime` `Redis` `Vercel`
+
+### Earlier projects
 
 <table>
 <tr>
@@ -19,7 +33,7 @@ I'm **Vighnesh**, a mechanical engineering student building AI applications in P
 <a href="https://bhavana-predictor.onrender.com/"><img src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/bhavana.svg" width="100%" alt="Bhavana · Text emotion classification"/></a>
 <p>See how a bidirectional GRU scores six emotions in English text. Try changing one word and watch the confidence scores shift.</p>
 <p><code>BiGRU</code> <code>Keras</code> <code>FastAPI</code></p>
-<a href="https://bhavana-predictor.onrender.com/"><strong>Try Bhavana ↗</strong></a>　·　<a href="https://github.com/vigszz/Bhavana-predictor">Source code</a>
+<a href="https://bhavana-predictor.onrender.com/"><strong>Try Bhavana 1.0 ↗</strong></a>　·　<a href="https://github.com/vigszz/Bhavana-predictor">Source code</a>
 </td>
 <td valign="top" width="50%">
 <a href="https://mansik-3.onrender.com/"><img src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/mansik.svg" width="100%" alt="Mansik · Student survey regression"/></a>
@@ -61,7 +75,7 @@ I'm **Vighnesh**, a mechanical engineering student building AI applications in P
 <p align="center">
   <a href="https://github.com/vigszz?tab=repositories"><img src="https://img.shields.io/github/stars/vigszz?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=077C91" alt="GitHub stars"/></a>
   <a href="https://github.com/vigszz?tab=followers"><img src="https://img.shields.io/github/followers/vigszz?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=6951BC" alt="GitHub followers"/></a>
-  <a href="https://github.com/vigszz/Bhavana-predictor/commits/main/"><img src="https://img.shields.io/github/last-commit/vigszz/Bhavana-predictor?style=flat-square&amp;label=Bhavana%20updated&amp;color=077C91" alt="Last Bhavana commit"/></a>
+  <a href="https://github.com/vigszz/Bhavana-AI/commits/main/"><img src="https://img.shields.io/github/last-commit/vigszz/Bhavana-AI?style=flat-square&amp;label=Bhavana%20updated&amp;color=077C91" alt="Last Bhavana commit"/></a>
 </p>
 
 <img src="https://raw.githubusercontent.com/vigszz/vigszz/output/snake-cyberpunk.svg" width="100%" alt="Animated snake tracing my GitHub contributions"/>
