@@ -8,7 +8,8 @@
 
 I'm **Vighnesh**, a mechanical engineering student building AI applications in Python. My latest project, **[Bhavana 2.0](https://bhavana-ai.vercel.app/)**, explores how emotion changes across a story told through text or voice. I’ve also used simulation data to model noise reduction in automotive mufflers.
 
-**Currently learning**　Generative AI and how agents use tools.  
+**Currently learning**　Agentic AI, with a focus on how agents choose tools and carry out multi-step tasks.  
+**Completed**　Generative AI and retrieval-augmented generation (RAG).  
 **Open to**　AI engineering and machine learning internships.
 
 ## Featured apps
