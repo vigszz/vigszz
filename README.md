@@ -1,32 +1,38 @@
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=3000&pause=1000&color=00F5FF&width=900&height=60&lines=Hey%2C+I'm+Vighnesh+%F0%9F%91%8B;AI+Engineer+%E2%9A%A1;I+build+models+for+text+and+images;From+Python+notebooks+to+live+AI+apps;Now+learning+Agentic+AI+%F0%9F%A4%96" alt="Hey, I'm Vighnesh 👋 · AI Engineer" width="100%" />
-
-<img width="100%" src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/profile-wave.svg" alt="Vighnesh Sarmalkar · AI Engineer · Machine learning, NLP and computer vision" />
+<img src="https://raw.githubusercontent.com/vigszz/vigszz/main/assets/genai-orbit.svg" width="100%" alt="Vighnesh Sarmalkar · Generative AI Engineer · Language models, voice AI and applied ML" />
 
 <p align="center">
-  <a href="#featured-apps"><strong>Live apps</strong></a>　 /　 <a href="#tech-stack"><strong>Tech stack</strong></a>　 /　 <a href="https://github.com/vigszz/vigszz/tree/main/deep-learning"><strong>Deep learning notebooks</strong></a>　 /　 <a href="#github-activity"><strong>GitHub activity</strong></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1400&color=38BACC&center=true&vCenter=true&width=900&height=56&lines=I+build+AI+apps+for+text+and+voice.;I+run+language+models+locally+with+Ollama.;Now+exploring+how+AI+agents+choose+tools." width="100%" alt="I build AI apps for text and voice. Now exploring tool-using agents." />
 </p>
 
-I'm **Vighnesh**, a mechanical engineering student building AI applications in Python. My latest project, **[Bhavana 2.0](https://bhavana-ai.vercel.app/)**, explores how emotion changes across a story told through text or voice. I’ve also used simulation data to model noise reduction in automotive mufflers.
+<p align="center">
+  <a href="https://bhavana-ai.vercel.app/"><strong>Try Bhavana 2.0 ↗</strong></a>　 /　 <a href="#engineering-projects">Engineering projects</a>　 /　 <a href="#toolkit">Toolkit</a>　 /　 <a href="https://github.com/vigszz/vigszz/tree/main/deep-learning">Notebooks</a>
+</p>
 
-**Currently learning**　Agentic AI, with a focus on how agents choose tools and carry out multi-step tasks.  
-**Completed**　Generative AI and retrieval-augmented generation (RAG).  
-**Open to**　AI engineering and machine learning internships.
+I'm a final-year mechanical engineering student building **generative AI applications** in Python. I first used machine learning to predict how much noise an automotive muffler could reduce. Now I’m interested in what a model can pick up from someone’s words and voice, and how it can show the evidence behind its answer.
 
-## Featured apps
+**Open to internships in Generative AI, NLP and machine learning.**
 
-### Bhavana 2.0 · Emotion analysis for text and voice
+## Bhavana 2.0  ·  From classification to conversation
 
-[**Try the live demo ↗**](https://bhavana-ai.vercel.app/)　·　[Source code](https://github.com/vigszz/Bhavana-AI)　·　[Model comparison](https://github.com/vigszz/Bhavana-AI#model-results)
+[**Live demo ↗**](https://bhavana-ai.vercel.app/)　 ·　 [Source code](https://github.com/vigszz/Bhavana-AI)　 ·　 [LangChain pipeline](https://github.com/vigszz/Bhavana-AI/blob/main/intelligence.py)　 ·　 [Model evaluation](https://github.com/vigszz/Bhavana-AI#model-results)
 
-[![Bhavana 2.0, a voice and text reflection app](https://raw.githubusercontent.com/vigszz/Bhavana-AI/main/docs/preview.png)](https://bhavana-ai.vercel.app/)
+My first version of Bhavana predicted one of six emotions. In **Bhavana 2.0**, you can tell a story by voice or text, see where the feeling changes and ask for a rewrite in one of nine tones.
 
-Choose **A small win**, enable **Use GPT**, and see how nervousness can turn into pride. Explore the phrases behind each emotion, listen to a reflection or rewrite a message in a different tone.
+[![Bhavana 2.0 home screen with listening modes, voice recording and text input](https://raw.githubusercontent.com/vigszz/Bhavana-AI/main/docs/preview.png)](https://bhavana-ai.vercel.app/)
 
-I built the GPT workflow with LangChain and FastAPI. When GPT is unavailable, a fine-tuned MiniLM model runs on CPU. On a 350-example synthetic challenge set, the deployed MiniLM classifier reached **74.86% accuracy**, up from **52.57%** for my original BiGRU.
+> **Try this with GPT enabled**  
+> “I spent all morning worrying about the interview. When they called back, I couldn’t stop smiling.”  
+> Look for the shift from worry to relief and check which words Bhavana highlights.
 
-`OpenAI` `LangChain` `FastAPI` `ONNX Runtime` `Redis` `Vercel`
+| Inside the app | How I built it |
+| :--- | :--- |
+| **Voice and language** | Users can review a transcript before analysis and listen to a reflection in English, Hindi, Marathi or Hinglish. |
+| **Grounded responses** | LangChain splits the story into passages. Pydantic validates GPT’s structured output, and the pipeline checks quoted phrases against the original text. |
+| **Local fallback** | When GPT is unavailable, a fine-tuned multilingual MiniLM model runs on CPU through ONNX Runtime and returns six emotion scores. |
 
-### More projects
+**How the classifier improved**　On a 350-example synthetic challenge set, MiniLM reached **74.86% accuracy** compared with **52.57%** for my original BiGRU. This comparison covers the classifiers only.
+
+## Engineering projects
 
 <table>
 <tr>
@@ -45,31 +51,22 @@ I built the GPT workflow with LangChain and FastAPI. When GPT is unavailable, a 
 </tr>
 </table>
 
-## Tech stack
-
-**Generative AI & retrieval**
+## Toolkit
 
 ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-147966?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-27272A?style=flat-square&logo=ollama&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-885408?style=flat-square&logo=huggingface&logoColor=white)
 
-Retrieval-augmented generation (RAG) · Local LLM inference with Ollama · Structured outputs with Pydantic
+| Area | Tools and methods |
+| :--- | :--- |
+| **Generative AI** | Prompt design, structured outputs, retrieval-augmented generation (RAG), embeddings and vector stores |
+| **Language and speech** | Transformers, MiniLM, ONNX Runtime, librosa, Praat Parselmouth |
+| **Modeling** | Python, PyTorch, TensorFlow, Keras, scikit-learn, XGBoost |
+| **APIs and deployment** | FastAPI, Pydantic, Upstash Redis, Vercel, Render, GitHub Actions |
+| **Data and experiments** | NumPy, pandas, MySQL, Jupyter, Google Colab |
 
-**Text & speech**
+**Currently exploring**　How agents choose a tool, inspect its output and decide whether they have enough evidence to answer.
 
-![Transformers](https://img.shields.io/badge/Transformers-514999?style=flat-square) ![MiniLM](https://img.shields.io/badge/MiniLM-443880?style=flat-square) ![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-215C85?style=flat-square) ![librosa](https://img.shields.io/badge/librosa-226A72?style=flat-square) ![Praat Parselmouth](https://img.shields.io/badge/Praat%20Parselmouth-55516B?style=flat-square)
-
-**Machine learning & deep learning**
-
-![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-C03924?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-B95000?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-B51B2B?style=flat-square&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-225D81?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-334155?style=flat-square&logo=python&logoColor=white)
-
-**Data & experimentation**
-
-![NumPy](https://img.shields.io/badge/NumPy-174C76?style=flat-square&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-401B70?style=flat-square&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-B84916?style=flat-square&logo=jupyter&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colab-86530A?style=flat-square&logo=googlecolab&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-176686?style=flat-square&logo=mysql&logoColor=white)
-
-**APIs & deployment**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-00786F?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-B51D57?style=flat-square&logo=pydantic&logoColor=white) ![Git](https://img.shields.io/badge/Git-BB3820?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-195ECC?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-161622?style=flat-square&logo=vercel&logoColor=white) ![Upstash Redis](https://img.shields.io/badge/Upstash%20Redis-18695A?style=flat-square&logo=upstash&logoColor=white) ![Render](https://img.shields.io/badge/Render-162238?style=flat-square&logo=render&logoColor=white)
-
-## Deep learning experiments
+<details>
+<summary><strong>Deep learning foundations · Five notebooks and results</strong></summary>
 
 | Notebook | What I tested | Recorded result |
 | :--- | :--- | :--- |
@@ -80,6 +77,8 @@ Retrieval-augmented generation (RAG) · Local LLM inference with Ollama · Struc
 | [Customer segmentation](https://github.com/vigszz/vigszz/tree/main/deep-learning/customer-segmentation) | Self-organizing map and K-means | **8,950** customers mapped |
 
 [Explore all five notebooks, plots and setup guides →](https://github.com/vigszz/vigszz/tree/main/deep-learning)
+
+</details>
 
 ## GitHub activity
 
